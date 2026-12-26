@@ -161,7 +161,7 @@ const renderProject = (project) => {
 };
 
 const renderViewer = (project, file) => {
-  const src = `content/${encodePath(file.path)}`;
+  const src = `content/${encodePath(file.path)}?v=20261226l`;
   const isVideo = ["mp4", "mov", "webm"].includes(file.ext);
   const media = isVideo
     ? `<video controls playsinline src="${src}"></video>`

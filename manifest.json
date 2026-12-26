@@ -4,7 +4,7 @@
       "id": "prospects-live-scouting-reports",
       "title": "Prospects Live Scouting Reports",
       "dir": "Prospects Live Scouting Reports",
-      "fileCount": 19,
+      "fileCount": 28,
       "files": [
         {
           "name": "2026 In Season Scouting Report - Ben Tryon.pdf",
@@ -63,6 +63,13 @@
           "size": 108031
         },
         {
+          "name": "2027 Pre Season Scouting Report - Blake Primrose.pdf",
+          "path": "Prospects Live Scouting Reports/2027 Pre Season Scouting Report - Blake Primrose.pdf",
+          "folder": "",
+          "ext": "pdf",
+          "size": 3031
+        },
+        {
           "name": "2027 Pre Season Scouting Report - Boston Kellner.pdf",
           "path": "Prospects Live Scouting Reports/2027 Pre Season Scouting Report - Boston Kellner.pdf",
           "folder": "",
@@ -75,6 +82,27 @@
           "folder": "",
           "ext": "pdf",
           "size": 92551
+        },
+        {
+          "name": "2027 Pre Season Scouting Report - Bryce Clavon.pdf",
+          "path": "Prospects Live Scouting Reports/2027 Pre Season Scouting Report - Bryce Clavon.pdf",
+          "folder": "",
+          "ext": "pdf",
+          "size": 2791
+        },
+        {
+          "name": "2027 Pre Season Scouting Report - Chase Colaianni.pdf",
+          "path": "Prospects Live Scouting Reports/2027 Pre Season Scouting Report - Chase Colaianni.pdf",
+          "folder": "",
+          "ext": "pdf",
+          "size": 2803
+        },
+        {
+          "name": "2027 Pre Season Scouting Report - Cole Cinnamond.pdf",
+          "path": "Prospects Live Scouting Reports/2027 Pre Season Scouting Report - Cole Cinnamond.pdf",
+          "folder": "",
+          "ext": "pdf",
+          "size": 2842
         },
         {
           "name": "2027 Pre Season Scouting Report - Cole Kuhn.pdf",
@@ -91,11 +119,39 @@
           "size": 92552
         },
         {
+          "name": "2027 Pre Season Scouting Report - Enmanuel Acevedo.pdf",
+          "path": "Prospects Live Scouting Reports/2027 Pre Season Scouting Report - Enmanuel Acevedo.pdf",
+          "folder": "",
+          "ext": "pdf",
+          "size": 2886
+        },
+        {
+          "name": "2027 Pre Season Scouting Report - Graham Keen.pdf",
+          "path": "Prospects Live Scouting Reports/2027 Pre Season Scouting Report - Graham Keen.pdf",
+          "folder": "",
+          "ext": "pdf",
+          "size": 2929
+        },
+        {
+          "name": "2027 Pre Season Scouting Report - Grayden Seuferling.pdf",
+          "path": "Prospects Live Scouting Reports/2027 Pre Season Scouting Report - Grayden Seuferling.pdf",
+          "folder": "",
+          "ext": "pdf",
+          "size": 2564
+        },
+        {
           "name": "2027 Pre Season Scouting Report - Jack Swanson.pdf",
           "path": "Prospects Live Scouting Reports/2027 Pre Season Scouting Report - Jack Swanson.pdf",
           "folder": "",
           "ext": "pdf",
           "size": 94673
+        },
+        {
+          "name": "2027 Pre Season Scouting Report - Jackson Young.pdf",
+          "path": "Prospects Live Scouting Reports/2027 Pre Season Scouting Report - Jackson Young.pdf",
+          "folder": "",
+          "ext": "pdf",
+          "size": 2693
         },
         {
           "name": "2027 Pre Season Scouting Report - Jacob Carrasco.pdf",
@@ -117,6 +173,13 @@
           "folder": "",
           "ext": "pdf",
           "size": 91447
+        },
+        {
+          "name": "2027 Pre Season Scouting Report - Quincy Pratt.pdf",
+          "path": "Prospects Live Scouting Reports/2027 Pre Season Scouting Report - Quincy Pratt.pdf",
+          "folder": "",
+          "ext": "pdf",
+          "size": 2812
         },
         {
           "name": "Aiden Robbins 2026 Draft Report.pdf",
@@ -1135,7 +1198,7 @@
           "path": "Portfolio PDF/Anthony Marotta Work Sample Links.pdf",
           "folder": "",
           "ext": "pdf",
-          "size": 3825
+          "size": 2885
         }
       ],
       "tag": "Overview",
