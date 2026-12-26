@@ -73,6 +73,9 @@ const renderHome = () => {
 };
 
 const foldersFor = (project) => {
+  if (Array.isArray(project.tabs) && project.tabs.length) {
+    return ["all", ...project.tabs];
+  }
   const folders = new Set();
   project.files.forEach((file) => {
     if (file.folder) folders.add(file.folder.split("/")[0]);
@@ -106,7 +109,9 @@ const renderProject = (project) => {
         .map((file) => {
           const kind = ["mp4", "mov", "webm"].includes(file.ext)
             ? "Video"
-            : file.ext.toUpperCase();
+            : file.ext === "html"
+              ? "Link"
+              : file.ext.toUpperCase();
           const location = file.folder ? file.folder : "Root";
           return `
             <a class="file-row" href="#/view/${project.id}/${encodePath(file.path)}">
@@ -161,6 +166,9 @@ const renderViewer = (project, file) => {
   const media = isVideo
     ? `<video controls playsinline src="${src}"></video>`
     : `<iframe title="${file.name}" src="${src}"></iframe>`;
+  const openAction = file.url
+    ? `<a class="btn btn-primary" href="${file.url}" target="_blank" rel="noopener">Open portal</a>`
+    : `<a class="btn btn-primary" href="${src}" download>Download</a>`;
 
   app.innerHTML = `
     <nav class="crumb">
@@ -175,7 +183,7 @@ const renderViewer = (project, file) => {
         <h1>${file.name}</h1>
         <div class="hero-actions">
           <a class="btn btn-ghost" href="#/project/${project.id}">Back</a>
-          <a class="btn btn-primary" href="${src}" download>Download</a>
+          ${openAction}
         </div>
       </div>
       <div class="viewer-frame">${media}</div>
