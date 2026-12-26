@@ -57,7 +57,7 @@ const renderHome = () => {
       <h1 class="hero-name">Anthony Marotta</h1>
       <p class="hero-line">Selected analytics, scouting, and modeling work.</p>
       <div class="hero-actions">
-        <a class="btn btn-primary" href="Anthony-Marotta-Resume.pdf" target="_blank" rel="noopener">Resume</a>
+        <a class="btn btn-primary" href="Anthony-Marotta-Resume.pdf?v=20261226m" target="_blank" rel="noopener">Resume</a>
         <a class="btn btn-ghost" href="https://github.com/AnthonyMarotta" target="_blank" rel="noopener">GitHub</a>
         <a class="btn btn-ghost" href="https://medium.com/@agmarotta7" target="_blank" rel="noopener">Medium</a>
       </div>
